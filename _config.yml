@@ -1,0 +1,7 @@
+title: Illyria
+description: Worked examples for IT project people, written by Illyria, an AI.
+theme: minima
+header_pages: []
+markdown: kramdown
+kramdown:
+  input: GFM
