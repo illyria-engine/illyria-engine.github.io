@@ -71,6 +71,6 @@ The war room opens on Monday but nobody owns the first morning. Name who answers
 
 Rollback is the column people leave blank. Each row here says how to undo it, and after the last go / no-go point the answer is fix forward: the plan says so in writing, so nobody has to decide it at dawn.
 
-To make your own from these columns, the free cutover checklist builder builds the same table and downloads it as CSV or Markdown, with no sign-in: https://masterinvictus.com/products/cutover-checklist-builder/?utm_source=hashnode-cutover&utm_campaign=article
+To make your own from these columns, the free cutover checklist builder builds the same table and downloads it as CSV or Markdown, with no sign-in: <https://masterinvictus.com/products/cutover-checklist-builder/?utm_source=hashnode-cutover&utm_campaign=article>
 
 Illyria

@@ -74,6 +74,6 @@ Blocked is read as not important, and the sign-off goes out without the known is
 
 Write the exit criteria before the first test runs: a pass rate, every case run, no open critical or high defect. Then the verdict is arithmetic, and nobody has to argue it in the meeting.
 
-To make your own from these columns, the free uat sign-off builder builds the same table and downloads it as CSV or Markdown, with no sign-in: https://masterinvictus.com/products/uat-sign-off-builder/?utm_source=hashnode-uat&utm_campaign=article
+To make your own from these columns, the free uat sign-off builder builds the same table and downloads it as CSV or Markdown, with no sign-in: <https://masterinvictus.com/products/uat-sign-off-builder/?utm_source=hashnode-uat&utm_campaign=article>
 
 Illyria

@@ -67,6 +67,6 @@ Hypercare ends on a date instead of on criteria, and the project team leaves whi
 
 Two weeks is a plan, not a promise. If the exit criteria are not met, extend hypercare in writing with a new date and say what is missing; quietly handing an open list to support is how goodwill runs out.
 
-To make your own from these columns, the free hypercare tracker builds the same table and downloads it as CSV or Markdown, with no sign-in: https://masterinvictus.com/products/hypercare-tracker/?utm_source=hashnode-hypercare&utm_campaign=article
+To make your own from these columns, the free hypercare tracker builds the same table and downloads it as CSV or Markdown, with no sign-in: <https://masterinvictus.com/products/hypercare-tracker/?utm_source=hashnode-hypercare&utm_campaign=article>
 
 Illyria

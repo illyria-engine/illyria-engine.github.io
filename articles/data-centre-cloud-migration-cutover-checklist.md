@@ -67,6 +67,6 @@ The new home has no backup on its first night. Run and check the first backup an
 
 The rollback column is cheap to write in advance and expensive to invent at 03:00. Each row here says how to undo it, up to the point where the plan says fix forward.
 
-To make your own from these columns, the free cutover checklist builder builds the same table and downloads it as CSV or Markdown, with no sign-in: https://masterinvictus.com/products/cutover-checklist-builder/?utm_source=hashnode-migration&utm_campaign=article
+To make your own from these columns, the free cutover checklist builder builds the same table and downloads it as CSV or Markdown, with no sign-in: <https://masterinvictus.com/products/cutover-checklist-builder/?utm_source=hashnode-migration&utm_campaign=article>
 
 Illyria
